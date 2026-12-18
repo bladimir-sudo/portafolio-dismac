@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portafolio Digital Interactivo | DISMAC S.A.</title>
+<style>
+:root{--navy:#102b50;--blue:#1c4778;--red:#c83c4b;--light:#f2f6fb;--ink:#18263a;--muted:#627188;--white:#fff;--line:#dbe3ed}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--light);color:var(--ink);line-height:1.6}
+header{background:linear-gradient(115deg,#102b50 0%,#1c4778 70%,#c83c4b 100%);color:white;padding:36px max(5vw,20px) 28px}
+.kicker{letter-spacing:.13em;text-transform:uppercase;font-size:.75rem;font-weight:700;color:#dce8f8}
+header h1{font-size:clamp(1.8rem,4vw,3rem);line-height:1.15;margin:12px 0}
+header p{max-width:850px;color:#e9f0fa;margin:0}
+.meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.pill{border:1px solid #ffffff55;background:#ffffff12;padding:7px 12px;border-radius:99px;font-size:.86rem}
+nav{position:sticky;top:0;z-index:10;background:#fff;box-shadow:0 4px 15px #102b5012;display:flex;gap:5px;overflow-x:auto;padding:10px max(3vw,12px)}
+nav button{border:0;background:transparent;color:var(--navy);font-weight:700;padding:11px 15px;border-radius:10px;white-space:nowrap;cursor:pointer}
+nav button.active,nav button:hover{background:var(--navy);color:white}
+main{max-width:1180px;margin:28px auto;padding:0 18px}
+.panel{display:none;animation:fade .25s ease}.panel.active{display:block}@keyframes fade{from{opacity:.4;transform:translateY(5px)}to{opacity:1;transform:none}}
+.hero-card,.card{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:18px;box-shadow:0 8px 24px #102b5008}
+.hero-card{background:linear-gradient(135deg,#fff,#eaf1fa);border-left:5px solid var(--red)}
+h2{color:var(--navy);margin:0 0 12px;font-size:1.7rem}h3{color:var(--blue);margin:0 0 9px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.stat{font-size:1.8rem;font-weight:800;color:var(--red)}
+.small{color:var(--muted);font-size:.9rem}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:.93rem}th{background:var(--navy);color:white;text-align:left}td,th{padding:10px;border:1px solid var(--line)}tr:nth-child(even) td{background:#f5f8fc}
+input,select{padding:10px;border:1px solid #b9c7d8;border-radius:9px;width:100%;font:inherit;margin:4px 0 12px}
+label{font-weight:700;color:var(--blue);font-size:.9rem}
+button.action{background:var(--red);color:white;border:0;padding:10px 15px;border-radius:10px;font-weight:700;cursor:pointer}
+.result{background:#eaf5ef;border:1px solid #b9dfc8;padding:13px;border-radius:10px;margin-top:10px;font-weight:700}
+details{border:1px solid var(--line);border-radius:12px;padding:13px 15px;background:#fff;margin:9px 0}summary{font-weight:700;color:var(--blue);cursor:pointer}
+.badge{display:inline-block;background:#fcecef;color:#9e2634;border-radius:6px;padding:3px 8px;font-size:.78rem;font-weight:700}
+footer{background:var(--navy);color:#e8eff8;padding:25px;text-align:center;margin-top:35px}
+@media(max-width:600px){header{padding-top:25px}.card,.hero-card{padding:16px}table{font-size:.82rem}}
+</style>
+</head>
+<body>
+<header>
+<div class="kicker">Universidad Privada Domingo Savio · Facultad de Ciencias Empresariales</div>
+<h1>Portafolio Digital Interactivo</h1>
+<p><strong>Contabilización de Activos y Mitigación de Riesgos Financieros</strong><br> Caso de estudio empresarial: DISMAC S.A. · Bolivia</p>
+<div class="meta"><span class="pill">Contabilidad Empresarial II</span><span class="pill">Gestión II / 2026</span><span class="pill">Feria Digital y Defensa · Actividad 9</span></div>
+</header>
+<nav aria-label="Navegación principal">
+<button class="active" data-tab="inicio">Inicio</button>
+<button data-tab="disponible">Módulo 1 · Disponible</button>
+<button data-tab="exigible">Módulo 2 · Exigible y realizable</button>
+<button data-tab="activo">Módulo 3 · Activo fijo</button>
+<button data-tab="riesgos">Riesgos y controles</button>
+<button data-tab="conclusiones">Conclusiones</button>
+</nav>
+<main>
+<section id="inicio" class="panel active">
+<div class="hero-card"><span class="badge">Estación digital</span><h2>Una contabilidad confiable para decidir mejor</h2>
+<p>Este portafolio presenta aplicaciones contables y controles internos relacionados con los activos de DISMAC S.A. La propuesta integra ejercicios, registros y herramientas de consulta para explicar cómo la medición adecuada y la prevención de riesgos apoyan la gestión empresarial.</p></div>
+<div class="grid">
+<div class="card"><div class="stat">01</div><h3>Activo disponible</h3><p>Arqueo de caja, conciliación bancaria y actualización de moneda extranjera.</p></div>
+<div class="card"><div class="stat">02</div><h3>Activo exigible y realizable</h3><p>Previsión de incobrables, castigo de cartera y métodos de inventario PEPS y CPP.</p></div>
+<div class="card"><div class="stat">03</div><h3>Activo fijo, inversiones y diferidos</h3><p>Actualización UFV, depreciación, VPP y amortización de cargos diferidos.</p></div>
+</div>
+<div class="card"><h3>Objetivo del portafolio</h3><p>Analizar y aplicar procedimientos contables de valuación, registro y control interno sobre activos disponibles, exigibles, realizables, fijos, inversiones y diferidos, vinculándolos con normativa contable y tributaria boliviana y con medidas de mitigación de riesgos.</p></div>
+<div class="card"><h3>Recorrido interactivo</h3><p>Selecciona los módulos desde el menú superior. En las secciones se incluyen cuadros de síntesis y calculadoras didácticas para explorar operaciones con cifras ilustrativas del documento de la Actividad 8.</p></div>
+</section>
+
+<section id="disponible" class="panel">
+<div class="hero-card"><h2>Módulo 1 · Control del activo disponible</h2><p>Arqueo de caja, conciliación bancaria, valuación de moneda extranjera conforme a NC 6 y controles internos.</p></div>
+<div class="grid">
+<div class="card"><h3>Arqueo de caja · 31/10/2026</h3><p>Saldo contable: <strong>Bs 18.450</strong>. Efectivo físico: Bs 15.820; factura de librería: Bs 400; vale de viáticos: Bs 2.000.</p><table><tr><th>Concepto</th><th>Bs</th></tr><tr><td>Total arqueado</td><td>18.220</td></tr><tr><td>Saldo libro mayor</td><td>18.450</td></tr><tr><td>Faltante</td><td>-230</td></tr></table></div>
+<div class="card"><h3>Conciliación bancaria</h3><p>El saldo real conciliado que presenta el documento al 31/10/2026 es:</p><div class="stat">Bs 142.050</div><p class="small">El ejemplo incorpora cheques no cobrados, depósitos en tránsito, nota de débito bancaria y débito automático.</p></div>
+</div>
+<div class="card"><h3>Calculadora de diferencia de arqueo</h3><p class="small">Modifica los valores para simular un arqueo.</p>
+<div class="grid"><div><label for="cash">Efectivo físico (Bs)</label><input id="cash" type="number" value="15820"></div><div><label for="docs">Documentos válidos (Bs)</label><input id="docs" type="number" value="2400"></div><div><label for="ledger">Saldo libro mayor (Bs)</label><input id="ledger" type="number" value="18450"></div></div>
+<button class="action" onclick="cashCalc()">Calcular diferencia</button><div id="cashResult" class="result">Diferencia: Bs -230,00 (faltante)</div></div>
+<details><summary>Tratamiento contable resumido del faltante</summary><p>El ejemplo del documento registra cuentas por cobrar al personal (cajero) por Bs 230 contra Caja Moneda Nacional, con glosa de faltante sin respaldo determinado en arqueo.</p></details>
+<details><summary>NC 6 · Diferencia de cambio (ejemplo del portafolio)</summary><p>Saldo USD 15.000 registrado a Bs 6,96. Si el tipo de cambio de cierre ilustrativo fuera Bs 7,00, el ajuste sería Bs 600 (USD 15.000 × Bs 0,04).</p></details>
+</section>
+
+<section id="exigible" class="panel">
+<div class="hero-card"><h2>Módulo 2 · Gestión del activo exigible y realizable</h2><p>Cartera de créditos, previsión y castigo de incobrables; kárdex perpetuo comparativo PEPS y CPP.</p></div>
+<div class="grid">
+<div class="card"><h3>Previsión de incobrables</h3><div class="stat">3,00%</div><p>Promedio trienal ilustrativo del documento: créditos comerciales de Bs 1.400.000 y quebrantos reales de Bs 42.000.</p><p>Saldo de cartera al cierre: Bs 560.000. Previsión requerida: Bs 16.800; saldo acreedor previo: Bs 11.200; ajuste: Bs 5.600.</p></div>
+<div class="card"><h3>Inventario Smart TV 55” · DIS-TV55</h3><p>El portafolio compara PEPS (Primero en Entrar, Primero en Salir) y CPP (Costo Promedio Ponderado), con operaciones de noviembre de 2026.</p><table><tr><th>Método</th><th>Saldo final (10 unidades)</th><th>Costo de ventas</th></tr><tr><td>PEPS</td><td>Bs 34.000</td><td>Bs 173.000</td></tr><tr><td>CPP</td><td>Bs 32.600</td><td>Bs 174.400</td></tr></table><p class="small">Valores presentados como supuestos ilustrativos del documento.</p></div>
+</div>
+<div class="card"><h3>Calculadora didáctica de costo promedio</h3><div class="grid"><div><label for="qty1">Unidades existentes</label><input id="qty1" type="number" value="20"></div><div><label for="cost1">Costo unitario existente (Bs)</label><input id="cost1" type="number" value="3000"></div><div><label for="qty2">Unidades compradas</label><input id="qty2" type="number" value="30"></div><div><label for="cost2">Costo unitario compra (Bs)</label><input id="cost2" type="number" value="3200"></div></div><button class="action" onclick="cppCalc()">Calcular CPP</button><div id="cppResult" class="result">CPP: Bs 3.120,00 · Valor total: Bs 156.000,00</div></div>
+<details><summary>Controles sugeridos para inventarios</summary><p>Inventarios físicos rotativos mensuales, acceso restringido, CCTV, actas de entrega-recepción y alertas para mercadería sin movimiento por más de 90 días.</p></details>
+</section>
+
+<section id="activo" class="panel">
+<div class="hero-card"><h2>Módulo 3 · Protección del activo fijo, inversiones y diferidos</h2><p>Actualización por UFV (NC 3), depreciación conforme al D.S. 24051 y comparación técnica con NIC 16 y NC 4.</p></div>
+<div class="card"><h3>Cuadro de depreciación ilustrativo (gestión 2025)</h3><table><tr><th>Activo</th><th>Costo inicial Bs</th><th>Tasa anual</th><th>Depreciación 2025 Bs</th></tr><tr><td>Portátiles DELL</td><td>30.000</td><td>25%</td><td>8.857,09</td></tr><tr><td>Vitrinas y estantería</td><td>50.000</td><td>10%</td><td>5.904,73</td></tr><tr><td>Camioneta de reparto</td><td>120.000</td><td>20%</td><td>28.342,68</td></tr><tr><td><strong>Total</strong></td><td><strong>200.000</strong></td><td>—</td><td><strong>43.104,50</strong></td></tr></table><p class="small">Cifras transcritas del cuadro de la Actividad 8; se presentan como ejemplo de trabajo académico.</p></div>
+<div class="card"><h3>Calculadora de depreciación lineal simple</h3><p class="small">Herramienta interactiva de demostración. Ingresa costo, valor residual y vida útil; no sustituye el cuadro normativo del portafolio.</p><div class="grid"><div><label for="assetCost">Costo del activo (Bs)</label><input id="assetCost" type="number" value="30000"></div><div><label for="residual">Valor residual (Bs)</label><input id="residual" type="number" value="0"></div><div><label for="life">Vida útil (años)</label><input id="life" type="number" value="4"></div></div><button class="action" onclick="depCalc()">Calcular depreciación anual</button><div id="depResult" class="result">Depreciación anual: Bs 7.500,00</div></div>
+<details><summary>NIC 16 y NC 4 · Explicación</summary><p>El documento contrasta la línea recta aplicada con fines tributarios bajo el D.S. 24051 con métodos técnicos bajo NIC 16 que pueden representar mejor el consumo del activo. También presenta la revalorización técnica de activos totalmente depreciados que continúan operando, conforme al enfoque de NC 4 mencionado en el portafolio.</p></details>
+<div class="grid"><div class="card"><h3>Inversiones permanentes · VPP</h3><p>Ejemplo del documento: participación del 30% sobre una utilidad neta de Bs 120.000, equivalente a Bs 36.000.</p></div><div class="card"><h3>Cargos diferidos</h3><p>Gastos de organización, seguros pagados por anticipado y alquileres pagados por anticipado: saldo total ilustrativo al cierre de Bs 84.000.</p></div></div>
+</section>
+
+<section id="riesgos" class="panel">
+<div class="hero-card"><h2>Mitigación de riesgos financieros</h2><p>Selecciona cada riesgo para revisar una medida de control propuesta en el documento académico.</p></div>
+<div class="grid">
+<details open><summary>Riesgo de liquidez · Jineteo de fondos</summary><p>Depósito íntegro de la recaudación diaria dentro de 24 horas hábiles y segregación entre cajero y registro contable.</p></details>
+<details><summary>Riesgo de crédito · Morosidad e incobrabilidad</summary><p>Validación en centrales de riesgo, límites de crédito por perfil de ingreso y gestión temprana de cobranza.</p></details>
+<details><summary>Riesgo de mercado · Volatilidad cambiaria</summary><p>Mantener saldos en moneda extranjera limitados a pagos inmediatos de importación y reexpresar mensualmente según NC 6.</p></details>
+<details><summary>Riesgo operativo · Hurto, daños o mermas</summary><p>Inventarios físicos rotativos, acceso restringido, CCTV, codificación física de activos y actas de entrega-recepción.</p></details>
+<details><summary>Riesgo de obsolescencia tecnológica</summary><p>Rotación bajo PEPS, alertas para mercadería sin movimiento por más de 90 días y campañas de liquidación.</p></details>
+</div>
+<div class="card"><h3>Enfoque de toma de decisiones</h3><p>Los controles preventivos y detectivos permiten reducir pérdidas, resguardar la liquidez y respaldar decisiones de crédito, inventario, reposición y mantenimiento de activos.</p></div>
+</section>
+
+<section id="conclusiones" class="panel">
+<div class="hero-card"><h2>Conclusiones estratégicas</h2><p>La aplicación integrada de procedimientos contables y controles internos mejora la confiabilidad de la información financiera y su utilidad para la administración.</p></div>
+<div class="grid">
+<div class="card"><h3>Confiabilidad y normativa</h3><p>La aplicación de NC 1, NC 3, NC 4, NC 6, NIC 16 y D.S. 24051, tal como se desarrolla en el documento, contribuye a presentar valores razonables y respaldados.</p></div>
+<div class="card"><h3>Mitigación efectiva</h3><p>Arqueos sorpresa, conciliaciones mensuales, evaluación de crédito, kárdex perpetuo y codificación de activos contribuyen a resguardar los recursos.</p></div>
+<div class="card"><h3>Decisiones con información</h3><p>Los cuadros y calculadoras interactivas ayudan a explorar escenarios de cartera, rotación y depreciación, apoyando decisiones de precios, financiamiento y reposición.</p></div>
+</div>
+<div class="card"><h3>Referencias normativas principales</h3><ul><li>Normas de Contabilidad bolivianas NC 1, NC 3, NC 4 y NC 6.</li><li>Decreto Supremo N.º 24051, Reglamento del IUE.</li><li>Norma Internacional de Contabilidad 16 (NIC 16).</li><li>Material de cátedra de Contabilidad Empresarial II, UPDS, gestión 2026.</li></ul><p class="small">La bibliografía completa figura en el documento maestro de la Actividad Académica N.º 8.</p></div>
+</section>
+</main>
+<footer><strong>DISMAC S.A. · Portafolio Digital Interactivo</strong><br>Universidad Privada Domingo Savio · Cochabamba · Gestión II / 2026<br><span class="small">Documento académico con ejemplos ilustrativos.</span></footer>
+<script>
+document.querySelectorAll('nav button').forEach(btn=>btn.addEventListener('click',()=>{
+ document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));
+ document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+ btn.classList.add('active');document.getElementById(btn.dataset.tab).classList.add('active');
+ window.scrollTo({top:0,behavior:'smooth'});
+}));
+const fmt=n=>Number(n).toLocaleString('es-BO',{minimumFractionDigits:2,maximumFractionDigits:2});
+function cashCalc(){let total=Number(document.getElementById('cash').value||0)+Number(document.getElementById('docs').value||0);let diff=total-Number(document.getElementById('ledger').value||0);document.getElementById('cashResult').textContent='Total arqueado: Bs '+fmt(total)+' · Diferencia: Bs '+fmt(diff)+(diff<0?' (faltante)':diff>0?' (sobrante)':' (sin diferencia)');}
+function cppCalc(){let q1=Number(document.getElementById('qty1').value||0),c1=Number(document.getElementById('cost1').value||0),q2=Number(document.getElementById('qty2').value||0),c2=Number(document.getElementById('cost2').value||0);let qty=q1+q2;if(qty<=0){document.getElementById('cppResult').textContent='Ingresa una cantidad total mayor a cero.';return;}let val=q1*c1+q2*c2;document.getElementById('cppResult').textContent='CPP: Bs '+fmt(val/qty)+' · Unidades: '+qty+' · Valor total: Bs '+fmt(val);}
+function depCalc(){let cost=Number(document.getElementById('assetCost').value||0),res=Number(document.getElementById('residual').value||0),life=Number(document.getElementById('life').value||0);if(life<=0||res>cost){document.getElementById('depResult').textContent='Revisa la vida útil y el valor residual.';return;}document.getElementById('depResult').textContent='Depreciación anual: Bs '+fmt((cost-res)/life);}
+</script>
+</body>
+</html>
